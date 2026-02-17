@@ -1,0 +1,17 @@
+{
+  "name": "vibe-dashboard-backend",
+  "version": "1.0.0",
+  "description": "REST API backend for The Vibe Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["api", "dashboard", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
